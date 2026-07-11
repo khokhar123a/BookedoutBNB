@@ -1,0 +1,246 @@
+/* ============================================
+   SERVICES CAROUSEL STYLES
+   Bookedout BNB Website
+   ============================================ */
+
+/* ===== Services Section ===== */
+.services-section {
+    padding: var(--section-padding);
+    background: var(--gray-light);
+    overflow: hidden;
+}
+
+/* ===== Carousel Wrapper ===== */
+.carousel-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ===== Carousel Container ===== */
+.carousel-container {
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    position: relative;
+}
+
+/* ===== Carousel Track ===== */
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+}
+
+/* ===== Individual Slide ===== */
+.carousel-slide {
+    min-width: 100%;
+    padding: 0 4px;
+}
+
+/* ===== Service Card ===== */
+.service-card {
+    background: var(--white-base);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+}
+
+.service-card:hover {
+    box-shadow: var(--shadow-xl);
+}
+
+/* ===== Card Header (Colored Top) ===== */
+.service-card-header {
+    padding: 40px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background colors for each service */
+.meta-ads-bg {
+    background: linear-gradient(135deg, #1877F2, #0D65D9);
+}
+
+.listing-opt-bg {
+    background: linear-gradient(135deg, var(--red-primary), var(--red-dark));
+}
+
+.seo-bg {
+    background: linear-gradient(135deg, var(--green-dark), #1D8348);
+}
+
+.wishlist-bg {
+    background: linear-gradient(135deg, #E91E63, #C2185B);
+}
+
+.service-icon-large {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+}
+
+.service-icon-large i {
+    font-size: 2.2rem;
+    color: var(--white-base);
+}
+
+.service-number {
+    font-size: 4rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.15);
+    line-height: 1;
+}
+
+/* ===== Card Body ===== */
+.service-card-body {
+    padding: 36px;
+}
+
+.service-name {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.service-tagline {
+    color: var(--red-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.service-desc {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+/* ===== Service Features List ===== */
+.service-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.service-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--gray-body);
+}
+
+.service-features li i {
+    color: var(--green-success);
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+/* ===== Service Result Box ===== */
+.service-result {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--gray-light);
+    padding: 18px 22px;
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--green-success);
+}
+
+.result-icon {
+    width: 48px;
+    height: 48px;
+    background: var(--green-success);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.result-icon i {
+    color: var(--white-base);
+    font-size: 1.2rem;
+}
+
+.result-stat {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--green-success);
+    line-height: 1.2;
+}
+
+.result-label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--gray-body);
+}
+
+/* ===== Carousel Navigation ===== */
+.carousel-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 36px;
+}
+
+.carousel-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--gray-soft);
+    background: var(--white-base);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-normal);
+    color: var(--black-primary);
+}
+
+.carousel-btn:hover {
+    background: var(--red-primary);
+    border-color: var(--red-primary);
+    color: var(--white-base);
+    transform: scale(1.05);
+}
+
+/* ===== Carousel Dots ===== */
+.carousel-dots {
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--gray-soft);
+    background: transparent;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    padding: 0;
+}
+
+.dot.active {
+    background: var(--red-primary);
+    border-color: var(--red-primary);
+    width: 32px;
+    border-radius: 6px;
+}
+
+.dot:hover:not(.active) {
+    border-color: var(--red-primary);
+}
