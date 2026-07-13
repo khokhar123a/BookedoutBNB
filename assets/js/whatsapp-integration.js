@@ -20,7 +20,7 @@
     //         no dashes, no plus sign)
     // Example: '15551234567' for US number
     // =============================================
-    const WHATSAPP_NUMBER = '923055838822'; // ← CHANGE THIS TO YOUR NUMBER
+    const WHATSAPP_NUMBER = '16414998943'; // ← CHANGE THIS TO YOUR NUMBER
 
 
     /**
